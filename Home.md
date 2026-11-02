@@ -1,6 +1,6 @@
 # Dotfiles Wiki
 
-Welcome to the technical documentation for **[javiiervm/dotfiles](https://github.com/javiiervm/dotfiles)** — a personal, macOS-inspired Wayland environment built with **Hyprland, Quickshell, Bash, Python and Qt/QML**.
+Welcome to the technical documentation for **[javiiervm/dotfiles](https://github.com/javiiervm/dotfiles)** — a personal Wayland environment built with **Hyprland, Quickshell, Bash, Python and Qt/QML**.
 
 This project is primarily built and tested on **CachyOS**. It is **not a plug-and-play desktop environment on every machine**. The installer provides a safe route for copying and adapting user-level files, while hardware-specific integrations and plugins may need manual configuration.
 
