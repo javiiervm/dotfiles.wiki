@@ -46,7 +46,7 @@ flowchart TD
 
 .config/wal/templates/       # Pywal output templates
 .config/sddm/                # user-tracked login theme source (manual install)
-.config/{rofi,kitty,gtk-3.0,waybar,swaync,...}/
+.config/{kitty,gtk-3.0,fastfetch,wal,...}/
 ```
 
 ## Ownership and state

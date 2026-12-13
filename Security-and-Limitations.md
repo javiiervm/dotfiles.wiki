@@ -38,3 +38,16 @@ Do not publish logs or screenshots showing secrets. Do not commit real notificat
 ## Licensing
 
 No blanket open-source license has been added to this draft. Review third-party provenance and licensing first; include attribution and a clear license policy in the final repository before inviting broad redistribution.
+
+## Lock screen authentication
+
+The custom Quickshell lock screen authenticates the current user through the native Quickshell PAM API (`Quickshell.Services.Pam`).
+
+It uses the system's `login` PAM service and only unlocks the session after successful authentication.
+
+Passwords are not passed as shell arguments or written to temporary files.
+
+- Hyprlock is optional and can be retained as a fallback.
+- The system PAM configuration is not modified by the installer.
+- Authentication has been tested on CachyOS with Quickshell 0.3.2.
+- Compatibility with other PAM configurations must be validated before relying on the lock screen on a different distribution.

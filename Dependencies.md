@@ -17,7 +17,7 @@ The installer offers an **opt-in** `--packages` flag. It uses `pacman` for known
 | Hardware/services | `networkmanager`, `bluez`, `bluez-utils`, `power-profiles-daemon`, `pipewire`, `wireplumber`, `libpulse` | Network, Bluetooth, power and audio state |
 | Desktop utilities | `wl-clipboard`, `cliphist`, `playerctl`, `brightnessctl`, `grim`, `slurp` | Clipboard, media, brightness and screenshots |
 | Theme and helpers | `awww`, `python-pywal`, `cava`, `inotify-tools`, `jq` | Wallpapers, colors, visualizer and helper scripts |
-| Desktop profiles only | `hyprland`, `kitty`, `rofi-wayland`, `nautilus`, `hypridle`, `hyprlock`, `polkit-gnome` | Compositor and default external apps |
+| Desktop profiles only | `hyprland`, `kitty`, `hyprshot`, `xdg-user-dirs`, `nautilus`, `hypridle`, `polkit-gnome` | Compositor and default external apps |
 
 Installed packages **do not guarantee enabled services**. Confirm NetworkManager, bluetoothd and power-profiles-daemon are running as appropriate for your system and power-management setup. Do not enable conflicting power managers without checking your current configuration.
 

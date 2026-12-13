@@ -20,8 +20,8 @@ Available profiles:
 | Profile | User-level content | Risk |
 | --- | --- | --- |
 | `shell` (default) | `.config/quickshell` | Low to medium; might replace an existing shell config |
-| `desktop` | Shell + `hypr`, `wal`, `kitty`, `rofi`, `fastfetch`, `starship.toml` | **High**; replaces compositor configuration |
-| `all` | Desktop + GTK3, SwayNC, SwayOSD, Waybar and `.zshrc` | **High**; also replaces your terminal shell startup file |
+| `desktop` | Shell + `hypr`, `wal`, `kitty`, `fastfetch`, `starship.toml` | **High**; replaces compositor configuration |
+| `all` | Desktop + GTK3 and `.zshrc` | **High**; also replaces your terminal shell startup file |
 
 All destinations are under the current user's home. The repository's `.config/sddm/` is deliberately excluded, because copying it into `~/.config` does not install a system-wide login theme.
 

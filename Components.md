@@ -19,7 +19,7 @@ This page maps user-facing features to their implementation. All paths are relat
 | Battery / audio / network | `components/Battery.qml`, `Audio.qml`, `Network.qml` | Status indicators |
 | Emoji picker | `components/EmojiPicker.qml`, `EmojiService.qml` | Includes emoji dataset under `assets/emoji/` |
 | Settings panel | `components/SettingsPanel.qml` | Uses QML and Python settings editing |
-| Xavion | `components/XavionPanel.qml`, `XavionEmbedded.qml`, `XavionService.qml` | One shared service coordinating the UI and backend |
+| Xavion | `XavionEmbedded.qml`, `XavionService.qml` | One shared service coordinating the UI and backend |
 | Glass material | `Glass.qml`, `components/GlassSurface.qml` | Shared tint, opacity, border and radius behavior |
 
 ## Independent QML modules

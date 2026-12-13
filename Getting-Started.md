@@ -40,7 +40,7 @@ bash install.sh --profile desktop --dry-run
 bash install.sh --profile desktop --packages
 ```
 
-The `desktop` profile additionally installs Hyprland, wallpaper/theme helpers, Kitty, Rofi, Fastfetch and Starship. It changes the copied Hyprland config to use a generic monitor fallback and disables the author's hard-coded DRM device ordering. Even with this normalization, carefully inspect the other laptop-specific logic before you next log in.
+The `desktop` profile additionally installs Hyprland, wallpaper/theme helpers, Kitty, Fastfetch and Starship. It changes the copied Hyprland config to use a generic monitor fallback and disables the author's hard-coded DRM device ordering. Even with this normalization, carefully inspect the other laptop-specific logic before you next log in.
 
 The optional `--keep-hardware` flag skips those normalizations for cloning the author's exact environment. **Do not use it on different hardware.**
 
